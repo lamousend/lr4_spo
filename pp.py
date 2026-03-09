@@ -52,11 +52,6 @@ class SQLTable:
             cursor.close()
 
 
-db_config = {
-    'host': "srv221-h-st.jino.ru",
-    'database': "j30084097_137",
-    'user': "j30084097_137",
-    'password': "Gruppa137"}
 
 connection = mysql.connector.connect(**db_config)
 cursor = connection.cursor()
